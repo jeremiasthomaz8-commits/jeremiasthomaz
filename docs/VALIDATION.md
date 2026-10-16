@@ -26,6 +26,7 @@ Experiência verificada: visitante conhece o designer, navega pelas seções, ex
 | Fontes | Geist local, SIL Open Font License incluída em `public/fonts/OFL.txt` e no pacote estático. |
 | Imagens fornecidas | Seis imagens PNG de 1080×1080 importadas como WebP. Todos os seis cases foram percorridos no diálogo e confirmados com dimensões naturais de 1080×1080, sem erros no console. O contêiner do detalhe foi ajustado para manter a imagem inteira visível. |
 | Logo fornecido | Logo transparente original de 1844×1888 aplicado ao cabeçalho e ao rodapé, com SHA-256 idêntico ao arquivo enviado. Favicon e ícone de dispositivo derivados do mesmo arquivo. Proporções verificadas no desktop e em 390px; sem overflow ou avisos no console. |
+| Ícone da hero | Caractere Unicode substituído por SVG para impedir sua apresentação como emoji no celular. Em 390×844, confirmado como SVG decorativo de 30×30px com traço laranja `rgb(255, 69, 0)`, sem overflow horizontal. Captura em `artifacts/icone-mobile-corrigido.jpg`. Build e verificação da exportação passaram após a alteração. |
 
 ## Limites e itens para melhorar
 

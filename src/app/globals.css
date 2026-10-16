@@ -84,7 +84,7 @@ dialog::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(8px)}
 .hero-name{font-size:clamp(80px,8.8vw,129px);line-height:.82;font-weight:600;letter-spacing:-.075em;text-transform:uppercase}
 .hero-name>span{display:block}
 .hero-name .hero-surname{font-size:.49em;line-height:1;letter-spacing:-.055em;margin-top:6px;display:flex;align-items:center;gap:18px}
-.hero-star{color:var(--orange);font-size:.8em;line-height:1;font-weight:400}
+.hero-star{width:.8em;height:.8em;color:var(--orange)}
 .hero-description{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:37px}
 .hero-copy{font-size:12px;line-height:1.24;max-width:290px;letter-spacing:-.025em;text-transform:uppercase}
 .hero-person{display:flex;align-items:center;gap:10px;font-size:12px;align-self:start}

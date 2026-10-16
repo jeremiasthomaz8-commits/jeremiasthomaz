@@ -18,7 +18,7 @@ export function Hero() {
     <div className="hero-frame">
       <i className="corner corner-tl"/><i className="corner corner-tr"/><i className="corner corner-bl"/><i className="corner corner-br"/>
       <Reveal><p className="eyebrow hero-eyebrow">Designer multidisciplinar · Brasil</p></Reveal>
-      <Reveal delay={.08}><h1 id="hero-title" className="hero-name"><span>Jeremias</span><span className="hero-surname">Thomaz<span className="hero-star" aria-hidden="true">✳</span></span></h1></Reveal>
+      <Reveal delay={.08}><h1 id="hero-title" className="hero-name"><span>Jeremias</span><span className="hero-surname">Thomaz<svg className="hero-star" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="M16 2v28M2 16h28M6.1 6.1l19.8 19.8M6.1 25.9 25.9 6.1" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></span></h1></Reveal>
       <div className="hero-description">
         <WordReveal className="hero-copy" text="Marcas, imagens e experiências feitas para marcar. Estratégia, direção visual e execução em cada detalhe."/>
         <Reveal delay={.25} className="hero-person"><Image src="/images/jeremias-hero.webp" width={42} height={42} alt=""/><p>Jeremias Thomaz<span>Designer & criativo</span></p></Reveal>
