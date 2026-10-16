@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.sites-runtime/
+.openai/*.tar.gz
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+.DS_Store
+artifacts/
