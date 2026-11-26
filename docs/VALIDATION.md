@@ -38,3 +38,11 @@ Experiência verificada: visitante conhece o designer, navega pelas seções, ex
 - Publicação no Sites não concluída: a criação retornou `slug 'jeremias-thomaz-portfolio' is already in use`. Nenhuma identidade de novo Site foi retornada. Os Sites anteriores e o domínio pessoal não foram alterados. O conteúdo de `out/` está pronto para publicação em hospedagem estática.
 
 Capturas locais: `artifacts/desktop.jpg` e `artifacts/mobile.jpg`. O [estudo da referência](DESIGN.md) registra os elementos observados antes da implementação.
+
+## Atualização do logo — 26 de novembro de 2026
+
+- Aplicado o SVG branco original `Logo 02.svg` ao cabeçalho e ao rodapé. O favicon usa o símbolo vermelho `Ícone 01.svg`; o ícone de dispositivo deriva do símbolo branco `Ícone 02.svg`. Os três SVGs copiados têm SHA-256 idêntico aos arquivos fornecidos.
+- Conferido o cabeçalho no desktop e nas larguras efetivas de 320 e 390px no navegador. SVG carregado, proporções preservadas e nenhuma sobreposição com o contato ou o menu. Em até 360px, removida a seta do botão de contato para manter “Vamos conversar” em uma linha completa. `scrollWidth` e `clientWidth` permaneceram iguais.
+- Confirmados o carregamento e as dimensões do logo do rodapé pelo DOM: 150×50px no desktop e 144×48px no mobile. Favicon PNG de 64×64px, SVG e Apple Touch Icon de 180×180px atualizados; referências de metadados conferidas.
+- `npm run build` e `npm run verify` passaram, com 21 assets locais verificados. Nenhum erro ou aviso no console da prévia. Captura do cabeçalho mobile: `artifacts/novo-logo-mobile.jpg`. Sem teste em aparelho físico.
+- O build informou uma vulnerabilidade conhecida na versão instalada do Next.js e recomendou atualização de segurança. A compilação passou após a repetição solicitada pelo próprio CLI. Dependências não foram alteradas nesta troca de logo.

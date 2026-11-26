@@ -33,7 +33,7 @@ Edite `src/content/portfolio.ts`:
 
 Tokens visuais, proporções, breakpoints e movimento estão em `src/app/globals.css`. Componentes separados em `src/components/`. Metadados em `src/app/layout.tsx`; canonical e sitemap apontam ao domínio pessoal já existente. Ao publicar em outro domínio definitivo, atualize esses endereços.
 
-O logo do cabeçalho e do rodapé usa `public/images/jeremias-logo.webp`, fornecido pelo usuário. O arquivo original mantém transparência e cores; `BrandLogo` controla sua apresentação. `node scripts/prepare-social.mjs` gera os ícones do navegador e do dispositivo a partir dele.
+O logo do cabeçalho e do rodapé usa `public/images/jeremias-logo.svg` (Logo 02, branco), fornecido pelo usuário em novembro de 2026. O SVG original mantém transparência, cores e formas; `BrandLogo` controla sua apresentação responsiva. O símbolo vermelho (Ícone 01) está em `public/favicon.svg`, e o branco (Ícone 02) em `public/images/jeremias-symbol.svg`. `node scripts/prepare-social.mjs` gera o favicon PNG e o ícone de dispositivo a partir desses símbolos.
 
 ## Referência e origem
 
