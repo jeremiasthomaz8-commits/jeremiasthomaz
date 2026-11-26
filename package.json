@@ -7,7 +7,8 @@
     "build": "next build",
     "typecheck": "tsc --noEmit",
     "preview": "node scripts/preview.mjs",
-    "verify": "node scripts/verify-export.mjs"
+    "verify": "node scripts/verify-export.mjs",
+    "verify:glass": "node scripts/verify-glass.mjs"
   },
   "dependencies": {
     "next": "16.4.2",

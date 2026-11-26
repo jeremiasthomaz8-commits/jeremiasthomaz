@@ -35,6 +35,8 @@ Tokens visuais, proporções, breakpoints e movimento estão em `src/app/globals
 
 O logo do cabeçalho e do rodapé usa `public/images/jeremias-logo.svg` (Logo 02, branco), fornecido pelo usuário em novembro de 2026. O SVG original mantém transparência, cores e formas; `BrandLogo` controla sua apresentação responsiva. O símbolo vermelho (Ícone 01) está em `public/favicon.svg`, e o branco (Ícone 02) em `public/images/jeremias-symbol.svg`. `node scripts/prepare-social.mjs` gera o favicon PNG e o ícone de dispositivo a partir desses símbolos.
 
+O material Liquid Glass da navegação e dos controles está em `src/components/liquid-glass.tsx`, `src/lib/glass-optics.ts` e `src/app/liquid-glass.css`. A [documentação do material](docs/LIQUID_GLASS.md) registra as camadas ópticas, os limites de desempenho e as alternativas de acessibilidade. `npm run verify:glass` verifica a geometria da lente e a classificação de contraste sem dependências adicionais de teste.
+
 ## Referência e origem
 
 O [estudo da referência](docs/DESIGN.md) registra fontes, medidas, cores, interação e decisões. A referência visual é https://mattis.framer.website/. Conteúdo e imagens são do portfólio existente https://www.jeremiasthomaz.com/, consultado no navegador. Nenhum código, marca, assinatura ou imagem da referência foi reutilizado.
